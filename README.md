@@ -33,7 +33,8 @@ python main.py
 - Diagrama de classes: docs/diagrama_de_classes.md
 ## Capturas de tela
 
-20
+[Projeto Final — Programação Orientada a Objetos com Python e PySide6.pdf](https://github.com/user-attachments/files/35412562/Projeto.Final.Programacao.Orientada.a.Objetos.com.Python.e.PySide6.pdf)
+
 
 ![Tela principal](docs/img/tela_principal.png)
 ## Decisões de modelagem
