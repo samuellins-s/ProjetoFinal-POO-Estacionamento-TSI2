@@ -1,6 +1,8 @@
 # ProjetoFinal-POO-Estacionamento
 
-[Projeto Final — Programação Orientada a Objetos com Python e PySide6.pdf](https://github.com/user-attachments/files/35412562/Projeto.Final.Programacao.Orientada.a.Objetos.com.Python.e.PySide6.pdf)
+<a href="https://github.com/user-attachments/files/35412562/Projeto.Final.Programacao.Orientada.a.Objetos.com.Python.e.PySide6.pdf">
+  <img width="900" height="130" alt="ESTACIONAMENTO (1)" src="https://github.com/user-attachments/assets/4787a0c8-039c-485c-9e22-303cac4f6482" />
+</a>
 
 ## Qual problema o sistema resolve? E para quem?
 - O sistema resolve o controle manual de um estacionamento com vários andares, evitando erros de vaga e de cobrança.
@@ -11,7 +13,7 @@
 - Ulisses Gabriel de Lima Pinheiro.
 
 Disciplina: Programação Orientada a Objetos — TSI/IFRN
-Tema escolhido: <Estacionamento>
+Tema escolhido: Estacionamento
 
 ## Requisitos:
 - Python 3.10 ou superior
