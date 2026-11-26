@@ -1,43 +1,57 @@
 # ProjetoFinal-POO-Estacionamento
+
 [Projeto Final — Programação Orientada a Objetos com Python e PySide6.pdf](https://github.com/user-attachments/files/35412562/Projeto.Final.Programacao.Orientada.a.Objetos.com.Python.e.PySide6.pdf)
 
-Descrição em 2 ou 3 linhas: qual problema o sistema resolve e para quem.
-## Integrantes
-- Nome completo do integrante 1
-- Nome completo do integrante 2
-- Nome completo do integrante 3
+## Qual problema o sistema resolve? E para quem?
+- O sistema resolve o controle manual de um estacionamento com vários andares, evitando erros de vaga e de cobrança.
+
+## Integrantes:
+- Maria Isabelly Soares da Silva.
+- Samuel de Macedo Lins.
+- Ulisses Gabriel de Lima Pinheiro.
+
 Disciplina: Programação Orientada a Objetos — TSI/IFRN
-Tema escolhido: <tema>
-## Requisitos
+Tema escolhido: <Estacionamento>
+
+## Requisitos:
 - Python 3.10 ou superior
 - Git
-- Sistema operacional em que foi testado: <Windows 11 / Ubuntu 22.04 / macOS>
-## Instalação
-1. Clone o repositório:
-git clone <url-do-repositorio>
-cd <pasta-do-projeto>
-2. Crie e ative o ambiente virtual:
+- Sistema operacional em que foi testado: <Windows 11>
+
+## Instalação:
+- 1. Clone o repositório:
+git clone <https://github.com/samuellins-s/ProjetoFinal-POO-Estacionamento-TSI2.git
+
+- 2. Crie e ative o ambiente virtual:
 Windows: python -m venv .venv e depois .venv\Scripts\activate
 Linux/macOS: python3 -m venv .venv e depois source .venv/bin/activate
-3. Instale as dependências:
+
+- 3. Instale as dependências:
 pip install -r requirements.txt
-## Execução
+
+## Execução:
 python main.py
-## Funcionalidades
+
+## Funcionalidades:
 | ID | Funcionalidade | Situação (completa / parcial) |
 | --- | --- | --- |
 | F1 | ... | ... |
-## Estrutura do projeto
+
+## Estrutura do projeto:
 (árvore resumida de pastas e módulos, com uma linha sobre cada pacote)
-## Documentação
+
+## Documentação:
 - Casos de uso: docs/casos_de_uso.md
 - Diagrama de classes: docs/diagrama_de_classes.md
-## Capturas de tela
 
+## Capturas de tela:
 ![Tela principal](docs/img/tela_principal.png)
-## Decisões de modelagem
+
+## Decisões de modelagem:
 Classe abstrata e subclasses escolhidas; composições e agregações adotadas e por quê.
-## Referências e uso de ferramentas
+
+## Referências e uso de ferramentas:
 Indique código de terceiros e o uso de ferramentas de IA, se houver.
-## Limitações conhecidas
+
+## Limitações conhecidas:
 O que não foi implementado ou funciona parcialmente.
