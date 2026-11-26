@@ -18,7 +18,7 @@ class Veiculo(ABC):
         pass
 
     def __str__(self) -> str:
-        return f'DESCRIÇÃO DO VEÍCULO:\nMarca {self.marca} ; Modelo: {self.modelo} ; Ano: {self.ano}'
+        return f'DESCRIÇÃO DO VEÍCULO:\nMarca {self.marca} ; Modelo: {self.modelo} ; Ano: {self.ano} ; Placa: {self.placa}'
 
 
 class Carro(Veiculo):
