@@ -89,4 +89,13 @@ class Estacionamento:
 
     def vagas_por_andar(self) -> list[tuple[int, int, int]]:
         """Lista com (número do andar, livres, ocupadas) de cada andar."""
-        pass
+        resumo: list[tuple[int, int, int]] = []
+        for andar in self._andares:
+            resumo.append(
+                (
+                    andar.numero,
+                    len(andar.vagas_livres),
+                    len(andar.vagas_ocupadas),
+                )
+            )
+        return resumo
