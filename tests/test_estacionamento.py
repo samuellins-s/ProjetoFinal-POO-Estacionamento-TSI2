@@ -69,7 +69,7 @@ class TestEstacionamento(unittest.TestCase):
         self.estacionamento.registrar_entrada(
             Carro("Fiat", "Uno", 2020, "ABC1234"), Entrada
         )
-        with self.assertRaises(VeiculoEstacionadoError);
+        with self.assertRaises(VeiculoEstacionadoError):
             self.estacionamento.registrar_entrada(
                 Carro("VW", "Gol", 2019, "ABC1234"), Entrada
             )
