@@ -1,6 +1,6 @@
 from abc import ABC, abstractmethod
-from tarifa import Tarifa
-from excecoes import PlacaInvalidaError
+from model.tarifa import Tarifa
+from model.excecoes import PlacaInvalidaError
 
 class Veiculo(ABC):
     def __init__(self, marca: str, modelo: str, ano: int, placa: str) -> None:
