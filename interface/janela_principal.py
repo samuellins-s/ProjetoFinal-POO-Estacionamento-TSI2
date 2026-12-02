@@ -105,7 +105,7 @@ class JanelaPrincipal(QMainWindow):
         self.setWindowTitle("Sistema de Estacionamento:")
 
         acoes = [
-            ("F1 - Configuração", lambda: DialogoF1(self,est, self).exec()),
+            ("F1 - Configuração", lambda: DialogoF1(self.est, self).exec()),
             ("F2 - Entrada", lambda: DialogoF2(self.est, self).exec()),
             ("F3 - Saída e cobrança", lambda: DialogoF3(self.est, self).exec()),
             ("F4 - Veículos no pátio", self.listar_patio),
