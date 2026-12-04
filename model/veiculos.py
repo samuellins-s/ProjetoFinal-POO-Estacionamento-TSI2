@@ -36,7 +36,7 @@ class Carro(Veiculo):
 
         fracoes = (minutos - 60 + 14) // 15
 
-        return tarifa.valor_hora + (fracoes * tarifa.valor_fracao)
+        return tarifa.preco_hora + (fracoes * tarifa.valor_fracao)
 
     def __str__(self) -> str:
         return super().__str__()
@@ -57,7 +57,7 @@ class Moto(Veiculo):
 
         fracoes = (minutos - 60 + 14) // 15
 
-        return tarifa.valor_hora + (fracoes * tarifa.valor_fracao)
+        return tarifa.preco_hora + (fracoes * tarifa.valor_fracao)
 
     def __str__(self) -> str:
         return super().__str__()
