@@ -6,7 +6,7 @@ from model.estacionamento import Estacionamento
 from model.excecoes import (
     EstacionamentoError,
     EstacionamentoLotadoError,
-    VeiculoEstacionadoError,
+    VeiculoJaEstacionadoError,
     VeiculoNaoEncontradoError,
 )
 
@@ -69,7 +69,7 @@ class TestEstacionamento(unittest.TestCase):
         self.estacionamento.registrar_entrada(
             Carro("Fiat", "Uno", 2020, "ABC1234"), Entrada
         )
-        with self.assertRaises(VeiculoEstacionadoError):
+        with self.assertRaises(VeiculoJaEstacionadoError):
             self.estacionamento.registrar_entrada(
                 Carro("VW", "Gol", 2019, "ABC1234"), Entrada
             )
@@ -98,7 +98,7 @@ class TestEstacionamento(unittest.TestCase):
             Carro("Fiat", "Uno", 2020, "ABC1234"), Entrada
         )
         saida = Entrada + timedelta(hours=1, minutes=40)
-        ticket = self.estaciomento.registrar_saida("abc1234", saida)
+        ticket = self.estacionamento.registrar_saida("abc1234", saida)
         self.assertEqual(ticket.valor_cobrado, 14)
         self.assertFalse(ticket.aberto)
         self.assertTrue(ticket.vaga.livre)
