@@ -12,7 +12,7 @@ class Formulario(QDialog):
     def __init__(self, titulo, estacionamento, parent=None) -> None:
         super().__init__(parent)
         self.est = estacionamento
-        self.setWindowTitle = (titulo)
+        self.setWindowTitle(titulo)
         self.caixa = QVBoxLayout()
         self.setLayout(self.caixa)
 
@@ -24,7 +24,7 @@ class Formulario(QDialog):
 
     def botao(self, texto, slot) -> None:
         botao = QPushButton(texto)
-        botao.clicled.connect(slot)
+        botao.clicked.connect(slot)
         self.caixa.addWidget(botao)
 
     def executar(self, acao) -> None:
@@ -62,7 +62,7 @@ class DialogoF1(Formulario):
 class DialogoF2(Formulario):
     def __init__(self, est, parent=None) -> None:
         super().__init__("F2 - Entrada", est, parent)
-        self.tipo = QComboBox
+        self.tipo = QComboBox()
         self.tipo.addItems(["Carro", "Moto"])
         self.caixa.addWidget(QLabel("Tipo:"))
         self.caixa.addWidget(self.tipo)
@@ -78,7 +78,7 @@ class DialogoF2(Formulario):
         def acao():
             classe = Carro if self.tipo.currentText() == "Carro" else Moto
             veiculo = classe(self.marca.text(), self.modelo.text(),
-                             int(self.ano.text()), self.modelo.text().upper())
+                             int(self.ano.text()), self.placa.text().upper())
             return str(self.est.registrar_entrada(veiculo))
         self.executar(acao)
 
