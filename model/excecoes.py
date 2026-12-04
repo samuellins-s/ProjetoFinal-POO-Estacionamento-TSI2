@@ -6,7 +6,7 @@ class EstacionamentoLotadoError(EstacionamentoError):
     pass
 
 
-class VeiculoEstacionadoError(EstacionamentoError):
+class VeiculoJaEstacionadoError(EstacionamentoError):
     pass
 
 
