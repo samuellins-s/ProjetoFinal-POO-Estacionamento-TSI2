@@ -1,4 +1,4 @@
-# ProjetoFinal-POO-Estacionamento
+# POO: ProjetoFinal - Estacionamento:
 
 <a href="https://github.com/user-attachments/files/35412562/Projeto.Final.Programacao.Orientada.a.Objetos.com.Python.e.PySide6.pdf">
   <img width="900" height="130" alt="ESTACIONAMENTO (1)" src="https://github.com/user-attachments/assets/4787a0c8-039c-485c-9e22-303cac4f6482" />
@@ -45,10 +45,16 @@ pip install -r requirements.txt
 
 | ID | Funcionalidade | Situação (completa / parcial) |
 | --- | --- | --- |
-| F1 | ... | ... |
+| F1 | Configuração (andares, vagas e tarifas de carro e moto) | completa |
+| F2 | Entrada (registro do veículo, alocação de vaga e ticket) | completa |
+| F3 | Saída e Cobrança (tempo, valor, recibo e liberação da vaga) | completa |
+| F4 | Veículos no pátio (placa, tipo, andar, vaga e hora de entrada) | completa |
+| F5 | Movimentação (entradas e saídas com o valor cobrado) | completa |
+| F4 | Vagas por Andar (livres e ocupadas de cada andar) | completa |
 
 ## Estrutura do projeto:
 
+```
 ProjetoFinal-POO-Estacionamento-TSI2/
 ├── data/
 |     └── __init__.py
@@ -57,7 +63,15 @@ ProjetoFinal-POO-Estacionamento-TSI2/
 ├── docs/
 |     └── casos_de_uso.md
 |     └── diagrama_de_classes.md
-|  
+|     └── img/
+|           └── 1_janela_principal.png
+|           └── 2_configuracao.png
+|           └── 3_entrada.png
+|           └── 4_saidaecobranca.png
+|           └── 5_veiculosnopatio.png
+|           └── 6_movimentacao.png
+|           └── 7_vagasporandar.png
+|
 ├── interface/
 |       └── __init__.py
 |       └── janela_principal.py
@@ -70,7 +84,7 @@ ProjetoFinal-POO-Estacionamento-TSI2/
 |      └── tarifa.py
 |      └── ticket.py
 |      └── vaga.py
-|      └── veiculos.p
+|      └── veiculos.py
 |
 ├── tests/
 |      └── __init__.py
@@ -80,6 +94,7 @@ ProjetoFinal-POO-Estacionamento-TSI2/
 ├── LICENSE
 ├── main.py
 └── README.md
+```
 
 ## Descrição sobre as pastas:
 
@@ -95,10 +110,26 @@ ProjetoFinal-POO-Estacionamento-TSI2/
 - Casos de uso: docs/casos_de_uso.md
 - Diagrama de classes: docs/diagrama_de_classes.md
 
-## Capturas de tela:
+## Janela Principal:
+![Janela Principal](docs/img/1_janela_principal.png)
 
-![Tela principal](docs/img/tela_principal.png)
-(falta por imagem da interface)
+## F1 - Configuração:
+![Configuração](docs/img/2_configuracao.png)
+
+## F2 - Entrada:
+![Entrada](docs/img/3_entrada.png)
+
+## F3 - Saída e Cobrança:
+![Saída e Cobrança](docs/img/4_saidaecobranca.png)
+
+## F4 - Veículos no Pátio:
+![Veículos no Pátio](docs/img/5_veiculosnopatio.png)
+
+## F5 - Movimentação:
+![Movimentação](docs/img/6_movimentacao.png)
+
+## F6 - Vagas Por Andar:
+![Vagas Por Andar](docs/img/7_vagasporandar.png)
 
 ## Decisões de modelagem:
 
