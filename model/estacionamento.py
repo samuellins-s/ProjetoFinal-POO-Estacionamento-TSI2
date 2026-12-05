@@ -5,7 +5,7 @@ from datetime import datetime
 from model.andar import Andar
 from model.excecoes import (
     EstacionamentoLotadoError,
-    VeiculoEstacionadoError,
+    VeiculoJaEstacionadoError,
     VeiculoNaoEncontradoError,
 )
 from model.ticket import Ticket
@@ -45,7 +45,7 @@ class Estacionamento:
         """Aloca a primeira vaga livre para o veículo e emite o ticket."""
         placa = self._normalizar_placa(veiculo.placa)
         if placa in self._tickets_abertos:
-            raise VeiculoEstacionadoError(
+            raise VeiculoJaEstacionadoError(
                 f"O veículo de placa {placa} já está no pátio."
             )
         vaga = self._buscar_vaga_livre()
