@@ -111,6 +111,7 @@ class JanelaPrincipal(QMainWindow):
             ("F4 - Veículos no pátio", self.listar_patio),
             ("F5 - Movimentação", self.listar_movimentacao),
             ("F6 - Vagas por andar", self.listar_vagas),
+            ("Resetar Estacionamento", self.resetar),
         ]
 
         caixa = QVBoxLayout()
@@ -162,3 +163,12 @@ class JanelaPrincipal(QMainWindow):
         self.mostrar_tabela("F6 - Vagas por andar",
                             ["Andar", "Livres", "Ocupadas"],
                             self.est.vagas_por_andar())
+
+    @Slot()
+    def resetar(self) -> None:
+        resposta = QMessageBox.question(
+            self, "Resetar Estacionamento",
+            "Isso apaha andares, veículos e movimentação. Continuar?")
+        if resposta == QMessageBox.StandardButton.Yes:
+            self.est.resetar()
+            QMessageBox.information(self, "Sucesso!", "Sistema resetado.")
