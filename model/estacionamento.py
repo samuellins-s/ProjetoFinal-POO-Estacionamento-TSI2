@@ -99,3 +99,9 @@ class Estacionamento:
                 )
             )
         return resumo
+
+    def resetar(self) -> None:
+        """Apaga andares, veículos no pátio e histórico."""
+        self._andares.clear()
+        self._tickets_abertos.clear()
+        self._historico.clear()
