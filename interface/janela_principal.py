@@ -103,6 +103,7 @@ class JanelaPrincipal(QMainWindow):
         super().__init__()
         self.est = estacionamento
         self.setWindowTitle("Sistema de Estacionamento:")
+        self.resize(350, 250)
 
         acoes = [
             ("F1 - Configuração", lambda: DialogoF1(self.est, self).exec()),
@@ -126,7 +127,7 @@ class JanelaPrincipal(QMainWindow):
     def mostrar_tabela(self, titulo, colunas, linhas) -> None:
         janela = QDialog(self)
         janela.setWindowTitle(titulo)
-        janela.resize(600, 300)
+        janela.resize(600, 350)
 
         tabela = QTableWidget(len(linhas), len(colunas))
         tabela.setHorizontalHeaderLabels(colunas)
