@@ -168,7 +168,7 @@ class JanelaPrincipal(QMainWindow):
     def resetar(self) -> None:
         resposta = QMessageBox.question(
             self, "Resetar Estacionamento",
-            "Isso apaha andares, veículos e movimentação. Continuar?")
+            "Isso apaga andares, veículos e movimentação. Continuar?")
         if resposta == QMessageBox.StandardButton.Yes:
             self.est.resetar()
             QMessageBox.information(self, "Sucesso!", "Sistema resetado.")
