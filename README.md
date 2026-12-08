@@ -21,21 +21,15 @@ Tema escolhido: Estacionamento
 
 - Python 3.10 ou superior
 - Git
-- Sistema operacional em que foi testado: <Windows 11>
+- Sistema operacional em que foi testado: <Windows 10 e 11>
 
-## Instalação:
+## Execução:
 
 - 1. Clone o repositório:
-git clone <https://github.com/samuellins-s/ProjetoFinal-POO-Estacionamento-TSI2.git
+git clone <https://github.com/samuellins-s/ProjetoFinal-POO-Estacionamento-TSI2.git>
 
-- 2. Crie e ative o ambiente virtual:
-  Windows: python -m venv .venv
-          .venv\Scripts\activate
-  Linux/macOS: python3 -m venv .venv
-          source .venv/bin/activate
-
-- 3. Instale as dependências:
-pip install -r requirements.txt
+- 2. Abra o terminal com CTRL + J e rode:
+"python main.py"
 
 ## Execução:
 
@@ -56,7 +50,12 @@ pip install -r requirements.txt
 
 ```
 ProjetoFinal-POO-Estacionamento-TSI2/
+├── .devcontainer
+|         └── devcontainer.json
+|         └── setup.sh
+|
 ├── data/
+|      └── __pycache__
 |     └── __init__.py
 |     └── carga_inicial.py
 |
@@ -73,18 +72,20 @@ ProjetoFinal-POO-Estacionamento-TSI2/
 |           └── 7_vagasporandar.png
 |
 ├── interface/
+|       └── __pycache__
 |       └── __init__.py
 |       └── janela_principal.py
 |
 ├── model/
-|      └── __init__.py
-|      └── andar.py
-|      └── estacionamento.py
-|      └── excecoes.py
-|      └── tarifa.py
-|      └── ticket.py
-|      └── vaga.py
-|      └── veiculos.py
+|      └── __pycache__
+|     └── __init__.py
+|     └── andar.py
+|     └── estacionamento.py
+|     └── excecoes.py
+|     └── tarifa.py
+|     └── ticket.py
+|     └── vaga.py
+|     └── veiculos.py
 |
 ├── tests/
 |      └── __init__.py
@@ -93,7 +94,8 @@ ProjetoFinal-POO-Estacionamento-TSI2/
 ├── .gitattributes
 ├── LICENSE
 ├── main.py
-└── README.md
+├── README.md
+└── requirements.txt
 ```
 
 ## Descrição sobre as pastas:
